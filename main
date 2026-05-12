@@ -1,0 +1,9 @@
+# Create known_faces folder with your face images
+mkdir known_faces
+cp your_photo.jpg known_faces/me.jpg
+
+# Download the files above, then:
+git init
+git add app.py requirements.txt render.yaml known_faces/ .gitignore
+git commit -m "Face recognition deployment"
+git push origin main
